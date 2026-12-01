@@ -47,6 +47,11 @@ export interface Metadata {
   features?: Record<string, string[]>;
   settings?: Record<string, unknown>;
   discordNative?: boolean;
+  /**
+   * Discord application the activity is published under. Presences with their own
+   * application show at the same time as the others; without it, Nowly's is used.
+   */
+  discordAppId?: string;
   imageProxy?: {
     hostSuffixes: string[];
     headers?: Record<string, string>;
